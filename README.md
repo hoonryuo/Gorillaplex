@@ -67,4 +67,4 @@ open room with everybody who has the game.
 - Be kind. The owner, admins and mods can kick or ban.
 - Kids: ask a parent first.
 
-Movement based on GorillaLocomotion by Another Axiom (MIT License). Not made by or connected to Another Axiom or Gorilla Tag.
+Movement based on GorillaLocomotion by Another Axiom ([MIT License](licenses/GorillaLocomotion-LICENSE.txt), for that part only). Not made by or connected to Another Axiom or Gorilla Tag.
